@@ -65,9 +65,9 @@
     "zod": "^3.24.4"
   },
   "scripts": {
-    "start": "craco start",
-    "build": "CI=false craco build",
-    "build:prod": "GENERATE_SOURCEMAP=false CI=false craco build",
+    "start": "node init && craco start",
+    "build": "node init && CI=false craco build",
+    "build:prod": "node init && GENERATE_SOURCEMAP=false CI=false craco build",
     "test": "craco test --watchAll=false",
     "test:ci": "CI=true craco test --coverage --watchAll=false",
     "analyze": "yarn build:prod && npx webpack-bundle-analyzer build/static/js/*.js",
